@@ -1,7 +1,7 @@
 # logisim-pong
 Pong game implemented as a Logisim circuit.
 
-Supports scores up to 9.
+Supports scores up to 15.
 
 Simulation frequency:
 - 8Hz: easy
